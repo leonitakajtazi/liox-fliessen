@@ -9,7 +9,6 @@ export const seoPages: Record<string, { title: string; description: string }> = 
 };
 export const seoPaths = Object.keys(seoPages);
 
-
 export function pageHtml(html: string, pathname: string, origin = SITE_URL) {
   const page = seoPages[pathname];
   if (!page) return html.replace('content="index, follow"', 'content="noindex, follow"');
